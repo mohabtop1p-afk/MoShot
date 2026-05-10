@@ -10,7 +10,7 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 
     <style>
-        /* الإعدادات الأساسية وإلغاء تأثير الضغط في الهاتف */
+        /* الإعدادات الأساسية */
         * {
             margin: 0;
             padding: 0;
@@ -30,7 +30,7 @@
             flex-direction: column;
         }
 
-        /* الخلفية الثابتة تماماً */
+        /* الخلفية الثابتة */
         .background-fixed {
             position: fixed;
             top: 0;
@@ -53,7 +53,7 @@
             justify-content: center;
             align-items: center;
             text-align: center;
-            padding: 50px 15px 20px; 
+            padding: 50px 15px 15px; 
         }
 
         .app-logo {
@@ -84,7 +84,7 @@
             line-height: 1.5;
         }
 
-        /* زر التحميل */
+        /* زر التحميل الذكي */
         .download-btn {
             background: linear-gradient(45deg, #ff0000, #990000);
             color: white;
@@ -98,6 +98,8 @@
             gap: 10px;
             box-shadow: 0 0 15px rgba(255, 0, 0, 0.4);
             transition: 0.3s ease-in-out;
+            cursor: pointer;
+            border: none;
             animation: pulse 2s infinite;
         }
 
@@ -109,7 +111,7 @@
 
         /* شارة آخر إصدار */
         .version-badge {
-            margin-top: 12px;
+            margin-top: 15px;
             font-size: 0.85rem;
             color: #ddd;
             font-weight: 700;
@@ -127,9 +129,23 @@
             font-size: 0.95rem;
         }
 
+        /* حاوية إعلانات البانر */
+        .ad-banner-container {
+            width: 100%;
+            max-width: 320px;
+            margin: 20px auto;
+            min-height: 50px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            overflow: hidden;
+            background: rgba(20, 20, 20, 0.4);
+            border-radius: 8px;
+        }
+
         /* قسم المميزات */
         .features-section {
-            padding: 10px 10px 30px; 
+            padding: 10px 10px 20px; 
             flex-grow: 1;
         }
 
@@ -154,7 +170,6 @@
             padding: 15px 8px;
             text-align: center;
             backdrop-filter: blur(5px);
-            cursor: default;
         }
 
         .feature-icon {
@@ -175,17 +190,16 @@
             line-height: 1.3;
         }
 
-        /* قسم عنا / السوشيال ميديا */
+        /* قسم عنا */
         .about-section {
             text-align: center;
-            padding: 10px 10px 20px;
+            padding: 20px 10px;
         }
 
         .about-title {
             font-size: 1.2rem;
             color: #fff;
             margin-bottom: 15px;
-            text-shadow: 0 0 10px rgba(255, 0, 0, 0.5);
         }
 
         .social-links {
@@ -212,32 +226,27 @@
         .social-btn:hover {
             transform: translateY(-5px);
             background: #ff0000;
-            color: #fff;
-            border-color: #ff0000;
             box-shadow: 0 5px 15px rgba(255, 0, 0, 0.5);
         }
 
-        /* الفوتر ولوجو الحقوق */
+        /* الفوتر */
         footer {
-            padding: 20px 10px 30px;
+            padding: 30px 10px;
             text-align: center;
             background: linear-gradient(to top, #000, transparent);
-            margin-top: auto;
         }
 
         .footer-logo {
             width: 150px; 
             filter: grayscale(1) brightness(2);
             margin-bottom: 10px;
-            opacity: 0.9;
+            opacity: 0.8;
         }
 
         .copyright {
             color: #aaa;
             font-size: 0.85rem;
             font-weight: 700;
-            letter-spacing: 1px;
-            text-transform: uppercase;
         }
     </style>
 </head>
@@ -250,64 +259,138 @@
         <h1 class="app-title">MO SHOT</h1>
         <p class="app-desc">احصل على أقوى إعدادات الهيدشوت والوان شوت بضغطة واحدة. ذكاء اصطناعي مخصص لهاتفك.</p>
         
-        <a href="#" class="download-btn">
+        <button id="downloadBtn" onclick="startDownloadProcess()" class="download-btn">
             <i class="fa-solid fa-cloud-arrow-down"></i> تحميل مجاني
-        </a>
-        
+        </button>
+
         <div class="version-badge">
             <i class="fa-solid fa-circle-check"></i> آخر إصدار
         </div>
     </header>
 
+    <div class="ad-banner-container">
+        <script>
+          atOptions = {
+            'key' : '2b2adbe72124c868bf11369d2bc1ce87',
+            'format' : 'iframe',
+            'height' : 50,
+            'width' : 320,
+            'params' : {}
+          };
+        </script>
+        <script src="https://www.highperformanceformat.com/2b2adbe72124c868bf11369d2bc1ce87/invoke.js"></script>
+    </div>
+
     <section class="features-section">
         <div class="features-grid">
-            
             <div class="feature-card">
                 <i class="fa-solid fa-microchip feature-icon"></i>
                 <h3>فحص الهاتف</h3>
                 <p>توليد إعدادات مخصصة لمواصفات جهازك.</p>
             </div>
-
             <div class="feature-card">
                 <i class="fa-solid fa-gauge-high feature-icon"></i>
                 <h3>سرعة فائقة</h3>
                 <p>تنظيف الهاتف لضمان سلاسة اللعب.</p>
             </div>
+        </div>
+    </section>
 
+    <div class="ad-banner-container">
+        <script>
+          atOptions = {
+            'key' : '2b2adbe72124c868bf11369d2bc1ce87',
+            'format' : 'iframe',
+            'height' : 50,
+            'width' : 320,
+            'params' : {}
+          };
+        </script>
+        <script src="https://www.highperformanceformat.com/2b2adbe72124c868bf11369d2bc1ce87/invoke.js"></script>
+    </div>
+
+    <section class="features-section" style="padding-top: 0;">
+        <div class="features-grid">
             <div class="feature-card">
                 <i class="fa-solid fa-crosshairs feature-icon"></i>
                 <h3>ضبط الإيم</h3>
                 <p>ماكرو ذكي لتنظيم التصويب نحو الرأس.</p>
             </div>
-
             <div class="feature-card">
                 <i class="fa-solid fa-arrows-rotate feature-icon"></i>
                 <h3>تحديث آلي</h3>
                 <p>يتوافق مع كل تحديث جديد لفري فاير.</p>
             </div>
-
         </div>
     </section>
+
+    <div class="ad-banner-container">
+        <script>
+          atOptions = {
+            'key' : '2b2adbe72124c868bf11369d2bc1ce87',
+            'format' : 'iframe',
+            'height' : 50,
+            'width' : 320,
+            'params' : {}
+          };
+        </script>
+        <script src="https://www.highperformanceformat.com/2b2adbe72124c868bf11369d2bc1ce87/invoke.js"></script>
+    </div>
 
     <section class="about-section">
         <h2 class="about-title">عنا / تابعنا</h2>
         <div class="social-links">
-            <a href="https://t.me/moshot1" target="_blank" class="social-btn" title="تليجرام">
-                <i class="fa-brands fa-telegram"></i>
-            </a>
-            <a href="https://youtube.com/@mohab-1x?si=Ujtzvc6T12ksqQHw" target="_blank" class="social-btn" title="يوتيوب">
-                <i class="fa-brands fa-youtube"></i>
-            </a>
-            <a href="https://tiktok.com/@mohab_1x1" target="_blank" class="social-btn" title="تيك توك">
-                <i class="fa-brands fa-tiktok"></i>
-            </a>
+            <a href="https://t.me/moshot1" target="_blank" class="social-btn"><i class="fa-brands fa-telegram"></i></a>
+            <a href="https://youtube.com/@mohab-1x?si=Ujtzvc6T12ksqQHw" target="_blank" class="social-btn"><i class="fa-brands fa-youtube"></i></a>
+            <a href="https://tiktok.com/@mohab_1x1" target="_blank" class="social-btn"><i class="fa-brands fa-tiktok"></i></a>
         </div>
     </section>
 
     <footer>
         <img src="https://h.top4top.io/p_3779l328f0.png" alt="MO Software Logo" class="footer-logo">
-        <div class="copyright">MO Software</div>
+        <div class="copyright">MO Software © 2026</div>
     </footer>
 
+    <script>
+        let isReady = false;
+        let isPreparing = false;
+
+        function startDownloadProcess() {
+            let btn = document.getElementById("downloadBtn");
+
+            // التحميل المباشر بعد انتهاء العداد
+            if (isReady) {
+                window.location.href = "https://mohabtop1p-afk.github.io/MoShot/moshot.apk";
+                return;
+            }
+
+            // منع الضغط المتكرر
+            if (isPreparing) return;
+            isPreparing = true;
+
+            // فتح الرابط المباشر لأدستيرا للربح
+            window.open("https://www.profitablecpmratenetwork.com/apdkc1ak9u?key=34f7c2742de084755afaa5919896084a", '_blank');
+
+            // عداد 20 ثانية
+            let time = 20;
+            btn.style.animation = "none";
+            btn.style.background = "#333";
+            btn.style.cursor = "not-allowed";
+
+            let timer = setInterval(() => {
+                time--;
+                btn.innerHTML = `<i class="fa-solid fa-spinner fa-spin"></i> انتظر ${time} ثانية...`;
+                
+                if (time <= 0) {
+                    clearInterval(timer);
+                    isReady = true;
+                    btn.innerHTML = `<i class="fa-solid fa-check-circle"></i> اضغط للتحميل الآن`;
+                    btn.style.background = "linear-gradient(45deg, #00b300, #008000)";
+                    btn.style.cursor = "pointer";
+                    btn.style.boxShadow = "0 0 20px rgba(0, 255, 0, 0.6)";
+                }
+            }, 1000);
+        }
+    </script>
 </body>
 </html>
